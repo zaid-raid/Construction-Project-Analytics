@@ -75,3 +75,8 @@ The interactive dashboard includes:
 
 **Zaid Raid**
 Civil Engineering Student
+
+
+## Dashboard
+
+![Dashboard](Images/Dashboard.png)
